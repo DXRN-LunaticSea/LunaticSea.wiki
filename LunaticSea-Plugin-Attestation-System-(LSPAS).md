@@ -1,14 +1,14 @@
 # Introduction
 
-LunaticSea introdute module system wo make to more customizable without modify the source code. But due to security issue, LunaticSea will also have module attestation system to make sure your module is safe enough to run in your bot. You can config your security level in `config.toml`. Below is all the meanings of each attestation.
+LunaticSea introdute plugin system wo make to more customizable without modify the source code. But due to security issue, LunaticSea will also have plugin  attestation system to make sure your module is safe enough to run in your bot. You can config your security level in `config.toml`. Below is all the meanings of each attestation.
 
 # MEET_STRONG_ATTESTATION
 The strongest attestation level, requirements:
 - Require [MEET_PLUGIN_ATTESTATION](#MEET_PLUGIN_ATTESTATION)
 - Require [MEET_BASIC_ATTESTATION](#MEET_BASIC_ATTESTATION)
-- Require file hash match with `LunaticSea Verified Module Repository (LSVMR)`
+- Require file hash match with `LunaticSea Verified Plugin Repository (LsVPR)`
 - Require current binary match with the latest one (Will look later)
-- Require current fingerprint match with `LunaticSea Verified Module Fingerprint List (LSVMFL)`
+- Require current fingerprint match with `LunaticSea Verified Plugin Fingerprint List (LsVPFL)`
 
 # MEET_PLUGIN_ATTESTATION
 The medium attestation level, requirements:
