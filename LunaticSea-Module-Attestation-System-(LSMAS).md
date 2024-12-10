@@ -19,7 +19,7 @@ The medium attestation level, requirements:
 
 # MEET_BASIC_ATTESTATION
 The lowest attestation level, requirements:
-- Require fingerprint with this format `module_name/target_bot_version/target_bot_codename`
+- Require fingerprint with this format `module_name/LunaticSea/target_bot_version`
 - Require return as a class
 - Not using bot config or credentials like `client.config`
 
